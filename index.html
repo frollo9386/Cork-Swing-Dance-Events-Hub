@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cork Swing Dance Events</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="icon-class" viewBox="-1 0 19 19">
+        <path d="M16.141 7.905c.24.102.24.269 0 .37l-7.204 3.058a1.288 1.288 0 0 1-.874 0L.859 8.276c-.24-.102-.24-.27 0-.371l7.204-3.058a1.287 1.287 0 0 1 .874 0zm-6.833 4.303 3.983-1.69v2.081c0 1.394-2.145 2.524-4.791 2.524s-4.79-1.13-4.79-2.524v-2.082l3.982 1.69a2.226 2.226 0 0 0 1.616 0zm4.94 1.677h1.642v-1.091a.822.822 0 1 0-1.643 0zm.82-3.603a.554.554 0 1 0-.553-.554.554.554 0 0 0 .554.554zm0 1.415a.554.554 0 1 0-.553-.555.554.554 0 0 0 .554.555z"/>
+      </symbol>
+      <symbol id="icon-registration" viewBox="0 0 24 24">
+        <path d="M17.75 3.935v-1.31a.75.75 0 1 0-1.5 0v1.25h-8.5v-1.25a.75.75 0 1 0-1.5 0v1.31a4.76 4.76 0 0 0-4 4.69v8.75A4.75 4.75 0 0 0 7 22.125h10a4.75 4.75 0 0 0 4.75-4.75v-8.75a4.76 4.76 0 0 0-4-4.69m-9.35 14h-1a.75.75 0 1 1 0-1.5h1a.75.75 0 1 1 0 1.5m0-3.08h-1a.75.75 0 1 1 0-1.5h1a.75.75 0 1 1 0 1.5m4.11 3.08h-1a.75.75 0 1 1 0-1.5h1a.75.75 0 1 1 0 1.5m0-3.08h-1a.75.75 0 1 1 0-1.5h1a.75.75 0 1 1 0 1.5m4.11 3.08h-1a.75.75 0 1 1 0-1.5h1a.75.75 0 1 1 0 1.5m0-3.08h-1a.75.75 0 1 1 0-1.5h1a.75.75 0 1 1 0 1.5m3.63-5H3.75v-1.25a3.24 3.24 0 0 1 2.5-3.15v1.15a.75.75 0 1 0 1.5 0v-1.25h8.5v1.25a.75.75 0 1 0 1.5 0v-1.15a3.24 3.24 0 0 1 2.5 3.15z"/>
+      </symbol>
+      <symbol id="icon-drop-in" viewBox="0 0 16 16">
+        <path d="M2.7 6.1Q2.2 6.1 2.5 6.6L7.4 11.7Q8 12.3 8.6 11.7L13.5 6.6Q13.8 6.1 13.3 6.1H2.7Z"/>
+      </symbol>
+      <symbol id="icon-progressive" viewBox="0 0 12 12">
+        <path d="M9 0a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V1a1 1 0 0 0-1-1zM5 3a1 1 0 0 0-1 1v7a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V4a1 1 0 0 0-1-1zM1 6a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1z"/>
+      </symbol>
+      <symbol id="icon-social" viewBox="-3 0 32 32">
+        <path d="M20.906 20.75c1.313 0.719 2.063 2 1.969 3.281-0.063 0.781-0.094 0.813-1.094 0.938-0.625 0.094-4.563 0.125-8.625 0.125-4.594 0-9.406-0.094-9.75-0.188-1.375-0.344-0.625-2.844 1.188-4.031 1.406-0.906 4.281-2.281 5.063-2.438 1.063-0.219 1.188-0.875 0-3-0.281-0.469-0.594-1.906-0.625-3.406-0.031-2.438 0.438-4.094 2.563-4.906 0.438-0.156 0.875-0.219 1.281-0.219 1.406 0 2.719 0.781 3.25 1.938 0.781 1.531 0.469 5.625-0.344 7.094-0.938 1.656-0.844 2.188 0.188 2.469 0.688 0.188 2.813 1.188 4.938 2.344zM3.906 19.813c-0.5 0.344-0.969 0.781-1.344 1.219-1.188 0-2.094-0.031-2.188-0.063-0.781-0.188-0.344-1.625 0.688-2.25 0.781-0.5 2.375-1.281 2.813-1.375 0.563-0.125 0.688-0.469 0-1.656-0.156-0.25-0.344-1.063-0.344-1.906-0.031-1.375 0.25-2.313 1.438-2.719 1-0.375 2.125 0.094 2.531 0.938 0.406 0.875 0.188 3.125-0.25 3.938-0.5 0.969-0.406 1.219 0.156 1.375 0.125 0.031 0.375 0.156 0.719 0.313-1.375 0.563-3.25 1.594-4.219 2.188zM24.469 18.625c0.75 0.406 1.156 1.094 1.094 1.813-0.031 0.438-0.031 0.469-0.594 0.531-0.156 0.031-0.875 0.063-1.813 0.063-0.406-0.531-0.969-1.031-1.656-1.375-1.281-0.75-2.844-1.563-4-2.063 0.313-0.125 0.594-0.219 0.719-0.25 0.594-0.125 0.688-0.469 0-1.656-0.125-0.25-0.344-1.063-0.344-1.906-0.031-1.375 0.219-2.313 1.406-2.719 1.031-0.375 2.156 0.094 2.531 0.938 0.406 0.875 0.25 3.125-0.188 3.938-0.5 0.969-0.438 1.219 0.094 1.375 0.375 0.125 1.563 0.688 2.75 1.313z"/>
+      </symbol>
+      <symbol id="icon-festival" viewBox="0 0 512 512">
+        <path d="M457.031,271.672C351.25,239.828,253.016,124.375,253.016,124.375c8.594,22.016,95.359,118.813,121.141,147.297H457.031z"/>
+        <path d="M49,271.672h84.75c25.391-28.484,110.813-125.281,119.266-147.297C253.016,124.375,154.781,239.828,49,271.672z"/>
+        <path d="M253.016,124.375c0,0-30.297,104.641-52.969,147.297h52.969h53.797C283.781,229.016,253.016,124.375,253.016,124.375z"/>
+        <path d="M182.172,509.063c17.266,1.469,33.5,2.438,47.953,2.938v-61.188c0-14.297,11.594-25.875,25.875-25.875s25.875,11.578,25.875,25.875V512c14.453-0.5,30.703-1.469,47.953-2.938c-4.5-63.297-11.688-172.938-14.203-211.516H256h-59.625C193.859,336.125,186.688,445.766,182.172,509.063z"/>
+        <path d="M420.797,496.594c26.031-5.078,51.469-11.594,74.047-19.906C468.969,375.172,463,297.547,463,297.547h-62.125C408.938,407.234,415.906,465.719,420.797,496.594z"/>
+        <path d="M111.125,297.547H49c0,0-5.969,77.625-31.844,179.141c22.578,8.313,48.016,14.828,74.047,19.906C96.094,465.719,103.078,407.234,111.125,297.547z"/>
+        <polygon points="274.5,2.141 328.609,25.734 328.609,43.438 362.438,63.797 313.063,70.594 313.063,62.188 274.5,60.047"/>
+        <path d="M242.344,9.656c0-5.344,4.313-9.656,9.641-9.656l0,0c5.328,0,9.641,4.313,9.641,9.656v100.781c0,5.344-4.313,9.656-9.641,9.656l0,0c-5.328,0-9.641-4.313-9.641-9.656V9.656z"/>
+      </symbol>
+      <symbol id="icon-live-music" viewBox="0 0 512 512">
+        <path d="M309.393,220.418H34.472v49.104h55.861c-6.3,11.9-9.907,25.47-9.907,39.874c0.008,47.206,38.252,85.442,85.458,85.466H272.04c47.19-0.024,85.434-38.26,85.457-85.466c0-12.9-2.953-25.092-8.08-36.063c84.056,16.642,113.66,82.371,113.66,82.371V134.244C463.077,134.244,424.298,220.418,309.393,220.418z M304.03,341.387c-8.262,8.222-19.445,13.247-31.99,13.262H165.884c-12.554-0.015-23.745-5.04-31.99-13.262c-8.23-8.253-13.247-19.437-13.255-31.99c0.008-12.554,5.025-23.738,13.255-31.991c3.221-3.213,7.009-5.749,11.026-7.883h148.069c4.024,2.134,7.805,4.67,11.042,7.883c8.214,8.253,13.239,19.437,13.246,31.991C317.269,321.95,312.244,333.134,304.03,341.387z"/>
+        <path d="M495.73,117.138c-8.986,0-16.279,7.293-16.279,16.286v223.1c0,8.978,7.293,16.27,16.279,16.27H512V117.138H495.73z"/>
+        <rect y="207.644" width="22.981" height="74.645"/>
+        <path d="M154.637,208.612h17.24c5.552,0,10.049-4.497,10.049-10.056c0-5.552-4.497-10.05-10.049-10.05h-17.24c-5.552,0-10.048,4.497-10.048,10.05C144.589,204.115,149.086,208.612,154.637,208.612z"/>
+        <path d="M207.782,208.612h17.24c5.552,0,10.049-4.497,10.049-10.056c0-5.552-4.497-10.05-10.049-10.05h-17.24c-5.552,0-10.049,4.497-10.049,10.05C197.733,204.115,202.23,208.612,207.782,208.612z"/>
+        <path d="M260.926,208.612h17.24c5.552,0,10.049-4.497,10.049-10.056c0-5.552-4.497-10.05-10.049-10.05h-17.24c-5.552,0-10.056,4.497-10.056,10.05C250.87,204.115,255.375,208.612,260.926,208.612z"/>
+      </symbol>
+      <symbol id="icon-practice" viewBox="0 0 24 24">
+        <path d="M2 4h2v4H2zm20 0h-2v4h2zM4 4.8h3v2.4H4zm13 0h3v2.4h-3zM7 5.2h10v1.6H7z"/>
+        <circle cx="12" cy="9" r="1.7"/>
+        <path d="M8.8 7.6h1.4v2.2H8.8zm5 0h1.4v2.2h-1.4z"/>
+        <path d="M9.4 13.2 7.2 9.8h1.7l1.4 2h3.4l1.4-2h1.7l-2.2 3.4v2.5l1.8 4h-1.8L12 16.5l-2.9 3.2H7.3l1.8-4z"/>
+      </symbol>
+      <symbol id="icon-workshop" viewBox="0 0 24 24">
+        <path d="M3 4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v6.17l1.3-1.3a1 1 0 0 1 1.4 0l1.43 1.43a1 1 0 0 1 0 1.4l-1.77 1.77a3.95 3.95 0 0 1-.61 4.75l-1.8 1.8a3.98 3.98 0 0 1-5.62 0l-.4-.4-1.2 1.2a1 1 0 1 1-1.42-1.42l1.2-1.2-.4-.4a3.97 3.97 0 0 1-.91-4.18H5a2 2 0 0 1-2-2V4zm2 0v8h3.04l.9-.9a3.97 3.97 0 0 1 4.76-.62l.3-.3V4H5zm5.35 11.76a2 2 0 0 0 .09 2.74l1.09 1.1a2 2 0 0 0 2.82 0l1.8-1.8a2 2 0 0 0 0-2.82l-1.1-1.1a2 2 0 0 0-2.82 0l-1.88 1.88z"/>
+      </symbol>
+      <symbol id="icon-friendly" viewBox="0 0 512 512">
+        <path d="M395.517,101.081l-48.098,43.517c-2.301,2.072-3.655,4.995-3.766,8.084c-0.117,2.957,0.919,5.846,2.881,8.057c-2.584,1.05-5.182,1.866-7.76,2.384c-25.462,5.176-52.844-6.736-73.884-3.551c-1.368,0.214-2.687,0.463-3.986,0.684c-3.614-0.926-7.372-1.7-11.366-2.308c-2.881-0.435-5.784-0.615-8.672-0.615c-8.291,0.021-16.562,1.389-24.778,2.646c-8.202,1.271-16.314,2.459-23.962,2.459c-4.022,0-7.905-0.318-11.636-1.091c-3.993-0.788-8.27-2.557-12.61-5.01c0.345-1.168,0.511-2.412,0.47-3.655c-0.124-3.088-1.492-6.011-3.78-8.084l-48.097-43.517C88.061,79.427-13.413,216.07,1.484,232.307c14.87,16.238,41.7,40.58,41.7,40.58c2.204,2.135,5.168,3.323,8.25,3.255c3.075-0.062,5.997-1.354,8.112-3.587l18.11-19.118c0.249,0.283,0.504,0.553,0.726,0.843c1.554,1.796,2.743,3.593,3.213,4.595c2.031,4.319,7.206,14.849,14.103,26.63c3.454,5.887,7.338,12.085,11.504,17.999c2.115,2.972,4.284,5.894,6.537,8.658c-6.108,7.559-6.067,18.656,0.594,26.166c7.435,8.402,20.266,9.169,28.661,1.728l0.581-0.518c-3.614,7.207-2.73,16.189,2.929,22.587c7.435,8.389,20.259,9.162,28.654,1.721l3.296-2.999c-4.512,7.4-3.896,17.185,2.15,24.011c7.434,8.374,20.258,9.148,28.647,1.734l5.085-4.602c-4.782,7.462-4.29,17.46,1.88,24.412c7.434,8.388,20.266,9.169,28.654,1.728l8.195-7.048c0.795,0.373,1.534,0.711,2.245,1.036l5.611,3.275l-0.048-0.041c2.784,1.672,5.707,3.026,8.72,3.973c3.02,0.946,6.143,1.499,9.321,1.499c3.455,0,6.985-0.663,10.254-2.128c3.31-1.45,6.343-3.703,8.851-6.55c3.013-3.386,5.002-7.359,6.025-11.498c2.985,1.085,6.115,1.63,9.218,1.63c3.752,0,7.496-0.774,10.979-2.308c3.475-1.534,6.716-3.835,9.39-6.854c3.316-3.731,5.41-8.174,6.316-12.776c1.769,0.359,3.572,0.56,5.382,0.56c3.738,0,7.49-0.76,10.973-2.307c3.482-1.528,6.709-3.835,9.376-6.848c3.621-4.09,5.797-9.031,6.529-14.089c0.774,0.069,1.555,0.097,2.322,0.097c4.498,0,8.913-0.968,12.99-2.695c4.083-1.741,7.863-4.27,10.924-7.69c2.82-3.213,4.976-6.958,6.502-10.993c1.514-4.049,2.411-8.368,2.426-12.797c0-1.616-0.125-3.248-0.415-4.864c15.65-17.398,23.92-46.377,27.5-53.978c0.118-0.249,0.242-0.504,0.387-0.761l17.612,18.58c2.1,2.232,5.023,3.524,8.098,3.587c3.096,0.068,6.059-1.12,8.263-3.255c0,0,26.83-24.342,41.707-40.58C525.395,216.07,423.935,79.427,395.517,101.081z M389.747,320.64c-0.884,2.363-2.184,4.532-3.461,5.956v-0.014c-1.168,1.34-2.992,2.639-5.114,3.551c-2.128,0.898-4.525,1.389-6.646,1.389c-1.389,0-2.668-0.214-3.697-0.56c-0.069-0.028-0.124-0.048-0.187-0.069l-23.153-22.346c-3.227-3.109-8.368-3.012-11.477,0.207c-3.116,3.227-3.026,8.368,0.2,11.477l18.677,18.027c0.069,0.179,0.131,0.352,0.221,0.532c0.781,1.527,1.168,3.241,1.168,4.94c-0.014,2.612-0.891,5.141-2.75,7.241c-1.099,1.244-2.378,2.142-3.78,2.764c-1.389,0.621-2.909,0.94-4.422,0.94c-2.618-0.014-5.154-0.899-7.268-2.764l-0.477-0.428c-0.083-0.097-0.145-0.208-0.235-0.318l-20.3-21.185c-3.096-3.247-8.243-3.358-11.476-0.263c-3.24,3.096-3.352,8.25-0.249,11.484l17.204,17.978c0.042,0.062,0.084,0.138,0.118,0.193c1.044,1.728,1.583,3.718,1.583,5.714c0,2.619-0.884,5.155-2.75,7.262c-1.092,1.23-2.377,2.128-3.78,2.764c-1.395,0.608-2.908,0.912-4.436,0.912c-2.605,0-5.148-0.884-7.255-2.742l-0.312-0.256l-6.287-5.044l-10.275-10.916c-3.075-3.255-8.208-3.407-11.47-0.332c-3.261,3.068-3.42,8.222-0.345,11.477l9.763,10.357c1.002,1.7,1.534,3.62,1.534,5.569c-0.007,2.598-0.891,5.141-2.743,7.228c-1.112,1.264-2.176,1.996-3.275,2.488c-1.092,0.477-2.259,0.732-3.682,0.739c-1.292,0-2.785-0.228-4.436-0.754c-1.665-0.525-3.455-1.34-5.32-2.432l-0.049-0.042l-2.854-1.659c7.939-7.49,8.554-19.975,1.264-28.204c-7.338-8.264-19.92-9.107-28.315-1.99l1.52-1.368c8.382-7.428,9.156-20.259,1.728-28.647c-7.435-8.389-20.266-9.162-28.648-1.728l-4.968,4.484c4.788-7.441,4.291-17.46-1.886-24.412c-7.428-8.388-20.245-9.169-28.647-1.727l-6.599,6.011c3.095-7.02,2.06-15.525-3.364-21.648c-7.422-8.395-20.259-9.162-28.648-1.734l-13.985,12.396c-1.755-2.205-3.517-4.561-5.244-7.007c-5.721-8.126-11.097-17.191-15.354-24.957c-4.27-7.767-7.448-14.261-8.837-17.226c-0.732-1.555-1.604-2.978-2.543-4.346c-1.464-2.135-3.144-4.118-4.864-5.991l68.695-72.516c6.081,3.696,12.624,6.716,19.685,8.167c5.031,1.022,10.012,1.395,14.884,1.395c9.279-0.007,18.199-1.368,26.449-2.639c2.073-0.332,4.111-0.636,6.095-0.94c-6.185,4.27-12.182,9.335-18.573,15.284c-18.179,16.977-33.885,37.713-42.584,47.137c-8.706,9.411,7.477,25.745,33.228,18.255c25.758-7.476,36.856-26.685,36.856-26.685l32.322-11.601l32.088,7.345l77.567,69.828l13.397,12.962l0.27,0.222c0.526,0.497,0.94,1.077,1.299,2.017c0.36,0.94,0.581,2.211,0.581,3.732C391.128,315.713,390.645,318.277,389.747,320.64z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="container">
+    <header>
+      <img class="banner-photo" src="swing-dance-banner.jpg" alt="Swing dancers enjoying a social dance">
+      <div class="header-copy">
+        <h1>Cork Swing Dance Events Hub</h1>
+        <h2>Never Miss A Beat</h2>
+        <p class="lead">Keep track of upcoming Swing Dance socials, classes and dance friendly events in the wider Cork area.</p>
+      </div>
+    </header>
+
+    <nav class="site-toolbar" aria-label="Site controls">
+      <div class="site-toolbar__location" role="group" aria-label="Location filter">
+        <details class="location-dropdown" id="location-dropdown">
+          <summary class="button location-dropdown__toggle">
+            <span id="current-location-label">Cork</span>
+            <svg class="location-dropdown__chevron" viewBox="0 0 12 12" aria-hidden="true">
+              <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+          </summary>
+          <fieldset class="location-dropdown__menu" aria-label="Choose event location">
+            <label class="location-dropdown__option">
+              <input name="event-location" type="radio" value="Cork" checked>
+              <span>Cork</span>
+            </label>
+            <label class="location-dropdown__option">
+              <input name="event-location" type="radio" value="Not Cork">
+              <span>Not Cork</span>
+            </label>
+            <label class="location-dropdown__option">
+              <input name="event-location" type="radio" value="Anywhere">
+              <span>Anywhere</span>
+            </label>
+          </fieldset>
+        </details>
+      </div>
+      <div class="site-toolbar__actions">
+        <button class="button button--success add-event-button" id="open-editor" type="button">Add event</button>
+        <button class="button" id="about-button" type="button">About</button>
+      </div>
+    </nav>
+
+    <section class="filter-section">
+      <div class="filter-buttons">
+        <button class="button filter-button style-filter-button filter-all active" data-filter="All" type="button">All</button>
+        <button class="button filter-button style-filter-button filter-lindy" data-filter="Lindy-hop" type="button">Lindy-hop</button>
+        <button class="button filter-button style-filter-button filter-charleston" data-filter="Charleston" type="button">Charleston</button>
+        <button class="button filter-button style-filter-button filter-balboa" data-filter="Balboa" type="button">Balboa</button>
+        <button class="button filter-button style-filter-button filter-blues" data-filter="Blues" type="button">Blues</button>
+        <button class="button filter-button style-filter-button filter-shag" data-filter="Shag" type="button">Shag</button>
+        <button class="button filter-button style-filter-button filter-solo-jazz" data-filter="Solo Jazz" type="button">Solo Jazz</button>
+        <button class="button filter-button" id="new-events-filter" type="button" aria-pressed="false">New (last 7 days)</button>
+      </div>
+    
+      <div class="filter-buttons">
+        <button class="button filter-button icon-filter-button" data-icon-filter="Social" type="button">
+          <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-social" xlink:href="#icon-social"></use>
+          </svg>
+          <span>Social</span>
+        </button>
+        <button class="button filter-button icon-filter-button" data-icon-filter="Dance Friendly" type="button">
+          <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-friendly" xlink:href="#icon-friendly"></use>
+          </svg>
+          <span>Dance Friendly</span>
+        </button>
+        <button class="button filter-button icon-filter-button" data-icon-filter="Live Music" type="button">
+          <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-live-music" xlink:href="#icon-live-music"></use>
+          </svg>
+          <span>Live Music</span>
+        </button>
+      </div>
+
+      <div class="filter-buttons">
+        <button class="button filter-button icon-filter-button" data-icon-filter="Class" type="button">
+          <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-class" xlink:href="#icon-class"></use>
+          </svg>
+          <span>Class</span>
+        </button>
+        
+        <button class="button filter-button icon-filter-button" data-icon-filter="Workshop" type="button">
+          <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-workshop" xlink:href="#icon-workshop"></use>
+          </svg>
+          <span>Workshop</span>
+        </button>
+
+        <button class="button filter-button icon-filter-button" data-icon-filter="Practice" type="button">
+          <svg class="filter-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <use href="#icon-practice" xlink:href="#icon-practice"></use>
+          </svg>
+          <span>Practice</span>
+        </button>
+      </div>
+
+      <div class="filter-feedback">
+        <p id="filter-summary" role="status" aria-live="polite">Loading events…</p>
+        <button class="button filter-button" id="clear-filters" type="button" hidden>Clear filters</button>
+      </div>
+    </section>
+
+    <div class="split-grid">
+      <section style="grid-column: 1 / -1;">
+        <div class="event-controls">
+          <div class="view-controls" role="group" aria-label="Event view">
+            <button class="button active" id="list-view-button" type="button" aria-pressed="true" aria-controls="list-view">List</button>
+            <button class="button" id="grid-view-button" type="button" aria-pressed="false" aria-controls="grid-view">Grid</button>
+            <button class="button" id="calendar-view-button" type="button" aria-pressed="false" aria-controls="calendar-view">Calendar</button>
+          </div>
+          <div class="event-period-selector">
+            <h2>
+              <button
+                class="button event-period-toggle"
+                id="event-period-toggle"
+                type="button"
+                aria-expanded="false"
+                aria-controls="event-period-menu"
+              >
+                <span id="event-period-label">Upcoming events</span>
+                <svg class="event-period-chevron" viewBox="0 0 12 12" aria-hidden="true">
+                  <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                </svg>
+              </button>
+            </h2>
+            <fieldset class="event-period-menu" id="event-period-menu" aria-label="Choose event period" hidden>
+              <label class="event-period-option">
+                <input name="event-period" type="radio" value="upcoming" checked>
+                <span>Upcoming events</span>
+              </label>
+              <label class="event-period-option">
+                <input name="event-period" type="radio" value="past">
+                <span>Past events</span>
+              </label>
+            </fieldset>
+          </div>
+        </div>
+        <div class="table-wrapper" id="list-view">
+          <table id="future-table">
+            <thead>
+              <tr>
+                <th>When</th>
+                <th>Event</th>
+                <th>Icons</th>
+                <th>Details</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="grid-view" hidden>
+          <div class="event-grid" id="event-grid" role="list" aria-label="Events"></div>
+          <p class="empty-state event-grid-message" id="event-grid-message" role="status" hidden></p>
+        </div>
+        <div id="calendar-view" hidden>
+          <div class="calendar-toolbar">
+            <button class="button" id="calendar-previous" type="button" aria-label="Previous month">Previous</button>
+            <h3 id="calendar-month" aria-live="polite"></h3>
+            <button class="button" id="calendar-next" type="button" aria-label="Next month">Next</button>
+          </div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+          <div class="calendar-agenda" id="calendar-agenda"></div>
+          <p class="calendar-message" id="calendar-message" role="status"></p>
+        </div>
+      </section>
+    </div>
+
+  </div>
+
+  <div class="modal-overlay details-modal" id="details-modal" aria-hidden="true">
+    <article class="detail-card" role="dialog" aria-modal="true" aria-labelledby="detail-title">
+      <div class="modal-actions modal-actions-top">
+        <button class="button button--accent" id="add-to-calendar" type="button">Add to calendar</button>
+        <button class="button button--neutral close-details" id="close-details" type="button" aria-label="Close event details">Close</button>
+      </div>
+      <div id="detail-content"></div>
+      <div class="modal-actions modal-actions-bottom">
+        <div class="action-menu" id="event-actions-menu">
+          <button
+            class="button action-menu__toggle"
+            id="event-actions-toggle"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="event-actions-list"
+            aria-label="Event actions"
+          >
+            <span class="action-menu__icon" aria-hidden="true">
+              <span class="action-menu__icon-line half first"></span>
+              <span class="action-menu__icon-line"></span>
+              <span class="action-menu__icon-line half last"></span>
+            </span>
+            <span>Actions</span>
+          </button>
+          <ul class="action-menu__list" id="event-actions-list" role="menu" aria-label="Event actions list">
+            <li class="action-menu__item-wrap" role="none">
+              <button class="button action-menu__item" id="edit-event" type="button" role="menuitem">Edit event</button>
+            </li>
+            <li class="action-menu__item-wrap" role="none">
+              <button class="button action-menu__item" id="cancel-event" type="button" role="menuitem">Cancel event</button>
+            </li>
+            <li class="action-menu__item-wrap" role="none">
+              <button class="button action-menu__item" id="duplicate-event" type="button" role="menuitem">Duplicate</button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="modal-overlay editor-modal" id="editor-modal" aria-hidden="true">
+    <article class="editor-card-shell" role="dialog" aria-modal="true" aria-label="Event creator">
+      <button class="button button--neutral editor-close" id="close-editor" type="button" aria-label="Close event editor">Close</button>
+
+      <div class="editor-header">
+        <h2>Create event</h2>
+        <p>Add a new event and it will appear in the table immediately.</p>
+      </div>
+
+      <form id="editor-form" class="editor-form">
+        <div class="field-group">
+          <label for="event-title">Event title</label>
+          <input type="text" id="event-title" name="title" placeholder="Your Event Name" required>
+        </div>
+
+        <div class="field-group">
+          <label>Dance styles</label>
+          <div class="editor-checkbox-grid">
+            <label><input type="checkbox" name="styles" value="Lindy-hop"> Lindy-hop</label>
+            <label><input type="checkbox" name="styles" value="Charleston"> Charleston</label>
+            <label><input type="checkbox" name="styles" value="Balboa"> Balboa</label>
+            <label><input type="checkbox" name="styles" value="Blues"> Blues</label>
+            <label><input type="checkbox" name="styles" value="Shag"> Shag</label>
+            <label><input type="checkbox" name="styles" value="Solo Jazz"> Solo Jazz</label>
+          </div>
+          <p class="note">Select at least one style.</p>
+        </div>
+
+        <div class="field-group">
+          <label>Event icons</label>
+          <div class="editor-checkbox-grid event-icons-grid">
+            <label><input type="checkbox" name="icons" value="Class"> Class</label>
+            <label><input type="checkbox" name="icons" value="Practice"> Practice</label>
+            <label><input type="checkbox" name="icons" value="Workshop"> Workshop</label>
+            <label class="row-start"><input type="checkbox" name="icons" value="Registration required"> Registration Required</label>
+            <label><input type="checkbox" name="icons" value="Drop In"> Drop in</label>
+            <label><input type="checkbox" name="icons" value="Progressive course"> Progressive Course</label>
+            <label class="row-start"><input type="checkbox" name="icons" value="Social"> Social</label>
+            <label><input type="checkbox" name="icons" value="Dance Friendly"> Dance Friendly</label>
+            <label><input type="checkbox" name="icons" value="Festival"> Festival</label>
+            <label><input type="checkbox" name="icons" value="Live Music"> Live Music</label>
+          </div>
+        </div>
+
+        <div class="editor-grid-4">
+          <div class="field-group">
+            <label for="event-date">Start date</label>
+            <input type="date" id="event-date" name="date" required>
+          </div>
+
+          <div class="field-group">
+            <label for="event-start-hour">Start time</label>
+            <div class="time-select-row">
+              <select id="event-start-hour" name="startHour" required>
+                <option value="">Hour</option>
+                <option value="00">00</option>
+                <option value="01">01</option>
+                <option value="02">02</option>
+                <option value="03">03</option>
+                <option value="04">04</option>
+                <option value="05">05</option>
+                <option value="06">06</option>
+                <option value="07">07</option>
+                <option value="08">08</option>
+                <option value="09">09</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+              </select>
+              <span class="time-separator">:</span>
+              <select id="event-start-minute" name="startMinute" required>
+                <option value="">Minute</option>
+                <option value="00">00</option>
+                <option value="15">15</option>
+                <option value="30">30</option>
+                <option value="45">45</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="event-end-hour">End time</label>
+            <div class="time-select-row">
+              <select id="event-end-hour" name="endHour" required>
+                <option value="">Hour</option>
+                <option value="00">00</option>
+                <option value="01">01</option>
+                <option value="02">02</option>
+                <option value="03">03</option>
+                <option value="04">04</option>
+                <option value="05">05</option>
+                <option value="06">06</option>
+                <option value="07">07</option>
+                <option value="08">08</option>
+                <option value="09">09</option>
+                <option value="10">10</option>
+                <option value="11">11</option>
+                <option value="12">12</option>
+                <option value="13">13</option>
+                <option value="14">14</option>
+                <option value="15">15</option>
+                <option value="16">16</option>
+                <option value="17">17</option>
+                <option value="18">18</option>
+                <option value="19">19</option>
+                <option value="20">20</option>
+                <option value="21">21</option>
+                <option value="22">22</option>
+                <option value="23">23</option>
+              </select>
+              <span class="time-separator">:</span>
+              <select id="event-end-minute" name="endMinute" required>
+                <option value="">Minute</option>
+                <option value="00">00</option>
+                <option value="15">15</option>
+                <option value="30">30</option>
+                <option value="45">45</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="event-end-date">End date</label>
+            <input type="date" id="event-end-date" name="endDate" required>
+          </div>
+          
+        </div>
+
+        <div class="field-group weekly-options">
+          <div class="weekly-inline-row">
+            <label class="weekly-toggle" for="multiple-weekly-events">
+              <input type="checkbox" id="multiple-weekly-events" name="multipleWeeklyEvents">
+              <span>Multiple weekly events</span>
+            </label>
+            <span class="weekly-inline-note">(When enabled, creates 2 to 6 events one week apart.)</span>
+            <div class="weekly-slider-row">
+              <input type="range" id="weekly-events-count" name="weeklyEventsCount" min="2" max="6" step="1" value="2" disabled>
+              <span class="weekly-slider-value" id="weekly-events-count-value">2</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="event-venue-id">Existing venue</label>
+          <select id="event-venue-id" name="venueId">
+            <option value="">Create or enter a new venue</option>
+          </select>
+          <p class="note">Choose a saved venue or leave empty to add a new one below.</p>
+        </div>
+
+        <div class="editor-grid-2">
+          <div class="field-group">
+            <label for="event-venue">Venue</label>
+            <input type="text" id="event-venue" name="venue" placeholder="Venue name" required>
+          </div>
+
+          <div class="field-group">
+            <label for="event-address">Address</label>
+            <input type="text" id="event-address" name="address" placeholder="Street and area" required>
+          </div>
+        </div>
+
+        <div class="editor-grid-2">
+          <div class="field-group">
+            <label for="event-eircode">Eircode</label>
+            <input type="text" id="event-eircode" name="eircode" placeholder="T12 ABCD" required>
+          </div>
+
+          <div class="field-group">
+            <label for="event-city">City</label>
+            <input type="text" id="event-city" name="city" placeholder="Cork" required>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="event-price">Price</label>
+          <input type="text" id="event-price" name="price" placeholder="Cost per person" required>
+        </div>
+
+        <div class="field-group">
+          <label for="event-description">Description</label>
+          <textarea id="event-description" name="description" placeholder="Describe what attendees can expect..." required></textarea>
+        </div>
+
+        <div class="field-group">
+          <label for="event-organiser">Organiser</label>
+          <input type="text" id="event-organiser" name="organiser" placeholder="Your name or organisation" required>
+        </div>
+
+        <div class="field-group">
+          <label for="event-additional-info-link">Additional Information Link</label>
+          <input type="text" id="event-additional-info-link" name="additionalInfoLink" placeholder="https://example.com/event-details">
+        </div>
+
+        <div class="submit-wrap">
+          <button class="button button--success add-event-button" type="submit">Create event</button>
+        </div>
+      </form>
+    </article>
+  </div>
+
+  <dialog class="about-dialog" id="about-dialog" aria-labelledby="about-title">
+    <div class="about-dialog__content">
+      <h2 id="about-title">About this site</h2>
+      <p>This site is built to help the Cork swing dance community to find upcoming socials, classes and dance-friendly events.</p>
+      <h3>Disclaimer</h3>
+      <p>Events are community-submitted. Details may be incorrect or may change, so please verify information directly with the organisers before attending.</p>
+      <p>Banner photo courtesy of the amazing <a href="https://www.joleencronin.com/aboutjoleen/" target="_blank" rel="noopener noreferrer">Joleen Cronin</a></p>
+      <div class="about-dialog__actions">
+        <button class="button button--success add-event-button" id="close-about" type="button">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
